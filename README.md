@@ -1,9 +1,9 @@
 <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="media/campus.webp" width="100%" alt="EdutechSRM — Your campus companion for Android" /></a>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="media/google-play.png" width="31%" alt="Get EdutechSRM on Google Play" /></a>
-  <a href="https://github.com/coderaarav12/edutechsrm-android/releases/latest"><img src="media/releases.svg" width="31%" alt="Release notes" /></a>
-  <a href="https://www.edutechsrm.in"><img src="media/web.svg" width="31%" alt="Web dashboard" /></a>
+  <a href="https://play.google.com/store/apps/details?id=in.edutechsrm.app"><img src="media/google-play.png" width="136" alt="Get EdutechSRM on Google Play" /></a>
+  <a href="https://github.com/coderaarav12/edutechsrm-android/releases/latest"><img src="media/releases.svg" width="136" alt="Release notes" /></a>
+  <a href="https://www.edutechsrm.in"><img src="media/web.svg" width="136" alt="Web dashboard" /></a>
 </p>
 
 # EdutechSRM for Android
